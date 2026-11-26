@@ -1,4 +1,4 @@
-def calculate(first_number, second_number, operator):  # subtraction branch
+def calculate(first_number, second_number, operator):  # merge conflict resolved
     """Perform a basic arithmetic operation on two numbers."""
     if operator == "+":
         return first_number + second_number
